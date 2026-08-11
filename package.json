@@ -1,0 +1,17 @@
+{
+  "name": "hindi-translator",
+  "version": "1.0.0",
+  "description": "A tiny local web app that translates English to Hindi using free translation services (MyMemory, with automatic fallback to Google's public endpoint)",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2"
+  }
+}
