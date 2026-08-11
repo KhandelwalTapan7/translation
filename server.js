@@ -1,19 +1,13 @@
 require('dotenv').config();
 const express = require('express');
-<<<<<<< HEAD
 const cors = require('cors');
-=======
->>>>>>> ad1f620f3595ca37cdc178baef48292e17486377
 const path = require('path');
 
 const app = express();
 const PORT = process.env.PORT || 3000;
 const MYMEMORY_EMAIL = process.env.MYMEMORY_EMAIL; // optional - raises MyMemory's daily limit from 5,000 to 50,000 chars
 
-<<<<<<< HEAD
 app.use(cors()); // allow other websites/apps to call this API
-=======
->>>>>>> ad1f620f3595ca37cdc178baef48292e17486377
 app.use(express.json());
 app.use(express.static(path.join(__dirname, 'public')));
 
@@ -118,7 +112,6 @@ async function translateText(text) {
   throw lastError || new Error('All translation providers failed');
 }
 
-<<<<<<< HEAD
 const rateLimit = require('express-rate-limit');
 const translateLimiter = rateLimit({
   windowMs: 60 * 1000, // 1 minute
@@ -127,9 +120,6 @@ const translateLimiter = rateLimit({
 });
 
 app.post('/api/translate', translateLimiter, async (req, res) => {
-=======
-app.post('/api/translate', async (req, res) => {
->>>>>>> ad1f620f3595ca37cdc178baef48292e17486377
   const { text } = req.body || {};
 
   if (!text || typeof text !== 'string' || !text.trim()) {
